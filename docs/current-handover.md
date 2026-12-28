@@ -1,6 +1,12 @@
 # Current development handover
 
-Last refreshed: 2026-11-18
+Last refreshed: 2026-12-28
+
+Windows CI now keeps tested packages and failure diagnostics for 3 days.
+The update repository still expires after 2 days. Release assets are unchanged.
+Actionlint passed and a parsed YAML comparison confirmed that only those
+two retention values changed. Check the [release guide](releasing.md) for
+download details. No migration is needed.
 
 This revision prepares **v0.14.1** for the stable Windows x64 channel. Check
 the [release](https://github.com/uafUa/yauml/releases/tag/v0.14.1) and tag workflow
