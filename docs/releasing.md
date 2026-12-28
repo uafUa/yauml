@@ -18,7 +18,7 @@ Every pull request and every push to `main` performs a clean build with:
 - all core, canvas, headless, import, UI smoke, and source-policy tests.
 
 Successful runs upload a tested portable ZIP and its SHA-256 checksum to the
-workflow run for 14 days, together with a tested hybrid Windows installer and
+workflow run for 3 days, together with a tested hybrid Windows installer and
 its checksum. The installer contains the complete application for an offline
 first install and configures its maintenance tool for later online updates.
 Open the run's **Artifacts** section to download them. These

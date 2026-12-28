@@ -135,7 +135,7 @@ jobs:
           name: visual-regression-diagnostics-${{ github.sha }}
           path: ${{ env.BUILD_DIRECTORY }}/visual-regression-artifacts
           if-no-files-found: ignore
-          retention-days: 7
+          retention-days: 3
 
       - name: Create portable package
         shell: pwsh
@@ -181,7 +181,7 @@ jobs:
             out/packages/*.exe
             out/packages/*.sha256
           if-no-files-found: error
-          retention-days: 14
+          retention-days: 3
 
       - name: Upload stable update repository
         if: github.ref_type == 'tag' && !contains(github.ref_name, '-')
